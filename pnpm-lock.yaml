@@ -20,19 +20,19 @@ importers:
 
   apps/http-server:
     dependencies:
-      '@types/express':
-        specifier: ^5.0.6
-        version: 5.0.6
+      '@repo/db':
+        specifier: workspace:*
+        version: link:../../packages/prisma
       express:
         specifier: ^5.3.0
         version: 5.3.0(supports-color@7.2.0)
     devDependencies:
-      '@repo/db':
-        specifier: workspace:*
-        version: link:../../packages/prisma
       '@repo/typescript-config':
         specifier: workspace:*
         version: link:../../packages/typescript-config
+      '@types/express':
+        specifier: ^5.0.6
+        version: 5.0.6
       '@types/node':
         specifier: 26.4.1
         version: 26.4.1
@@ -45,6 +45,9 @@ importers:
 
   apps/web:
     dependencies:
+      '@repo/db':
+        specifier: workspace:*
+        version: link:../../packages/prisma
       '@repo/ui':
         specifier: workspace:*
         version: link:../../packages/ui
@@ -58,9 +61,6 @@ importers:
         specifier: 19.2.8
         version: 19.2.8(react@19.2.8)
     devDependencies:
-      '@repo/db':
-        specifier: workspace:*
-        version: link:../../packages/prisma
       '@repo/eslint-config':
         specifier: workspace:*
         version: link:../../packages/eslint-config
@@ -85,22 +85,22 @@ importers:
 
   apps/ws-server:
     dependencies:
-      '@types/ws':
-        specifier: ^8.18.2
-        version: 8.18.2
+      '@repo/db':
+        specifier: workspace:*
+        version: link:../../packages/prisma
       ws:
         specifier: ^8.23.4
         version: 8.23.4
     devDependencies:
-      '@repo/db':
-        specifier: workspace:*
-        version: link:../../packages/prisma
       '@repo/typescript-config':
         specifier: workspace:*
         version: link:../../packages/typescript-config
       '@types/node':
         specifier: 26.4.1
         version: 26.4.1
+      '@types/ws':
+        specifier: ^8.18.2
+        version: 8.18.2
       tsx:
         specifier: ^4.23.16
         version: 4.23.16
@@ -161,9 +161,6 @@ importers:
       '@prisma/orm-toolchain':
         specifier: 8.0.1
         version: 8.0.1(@prisma/cli-engine@0.12.5(@prisma/management-api-sdk@1.127.0)(magicast@0.5.5))(@prisma/orm-framework@8.0.1(typescript@7.1.2))(magicast@0.5.5)(typescript@7.1.2)
-      '@types/pg':
-        specifier: ^8.23.1
-        version: 8.23.1
       dotenv:
         specifier: ^18.0.10
         version: 18.0.10
@@ -180,9 +177,15 @@ importers:
       '@types/node':
         specifier: 26.4.1
         version: 26.4.1
+      '@types/pg':
+        specifier: ^8.23.1
+        version: 8.23.1
       prisma:
         specifier: 8.0.1
         version: 8.0.1(@effect/platform-bun@4.2.0(effect@4.2.0))(@effect/platform-node@4.2.0(effect@4.2.0)(redis@6.4.0))(@types/node@26.4.1)(@types/pg@8.23.1)(@types/react@19.2.18)(arktype@2.2.10)(bare-buffer@3.7.4)(magicast@0.5.5)(pg@8.23.1)(redis@6.4.0)(supports-color@7.2.0)(temporal-polyfill@1.0.9)(tsx@4.23.16)(typescript@7.1.2)(ws@8.23.4)(zod@4.4.3)
+      typescript:
+        specifier: 7.1.2
+        version: 7.1.2
 
   packages/typescript-config: {}
 
