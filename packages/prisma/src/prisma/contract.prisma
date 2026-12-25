@@ -1,0 +1,12 @@
+// use prisma-8
+
+capabilities {
+  +postgres18
+  +postgresDriver
+}
+
+model User {
+  id       String @id @onCreate(uuid())
+  username String @unique
+  password String
+}
